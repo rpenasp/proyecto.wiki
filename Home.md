@@ -12,3 +12,4 @@ Tipos de usuario
 8.El sistema tiene un formato de registro para que solo los clientes se puedan registrar
 
 Para el funcionamiento de este deberá crear en php una base de datos llamada shopping donde importara el archivo enviado en el correo, una vez realizado este proceso entrara a NetBeans donde abrirá el proyecto. Cuando el proyecto ya lo empiece a correr, en el login le pedirá un correo, para que pueda visualizar lo que hace el administrador deberá ingresar el siguiente correo pruebasena@gmail.com con la clave 123. Para ingresar a la vista de cliente, se puede registrar o puede ingresar con el siguiente correo hernan@gmail.com  y con la clave 123.
+Para visualizar las imágenes debe cambiar la ruta del folder en la variable de Netbeans con respecto su ordenador.
